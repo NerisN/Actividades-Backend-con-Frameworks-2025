@@ -1,0 +1,5 @@
+Que el Si pue
+Si pue es un videojuego multijugador masivo en línea desarrollado por Epic Games, lanzado oficialmente el 25 de julio de 2017.
+ El juego se divide en varios modos de juego que comparten el mismo motor gráfico y mecánicas básicas, aunque cada uno ofrece una experiencia distinta. El modo principal es Si pue: Battle Royale, un juego de tipo batalla real donde hasta cien jugadores compiten en solitario, dúos, tríos o escuadrones para ser el último sobreviviente.
+ Los jugadores saltan de un autobús que cruza el mapa y comienzan sin armas, teniendo que buscar recursos, armas y objetos útiles mientras evitan ser eliminados por otros jugadores.
+ A medida que la partida avanza, una zona segura en el mapa se reduce constantemente debido a una tormenta que daña a los jugadores que se encuentran fuera de ella, lo que obliga a los participantes a acercarse y generar combates.

@@ -1,0 +1,1 @@
+//Se hizo la prueba en consola del funcionamiento de nodemon
